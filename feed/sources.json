@@ -46,7 +46,8 @@
    "license": "US federal public domain",
    "scamFilter": true,
    "enabled": true,
-   "_note": "Dec 14, 2026: consumer.ftc.gov/consumer-alerts/rss is gone (404/403). This is the FTC feed listed at ftc.gov/stay-connected/rss; scamFilter keeps scam and fraud items only."
+   "_note": "Dec 14, 2026: consumer.ftc.gov/consumer-alerts/rss is gone (404/403). This is the FTC feed listed at ftc.gov/stay-connected/rss; scamFilter keeps scam and fraud items only. strictFilter drops company-pricing settlements.",
+   "strictFilter": true
   },
   {
    "id": "fairfax-police",
