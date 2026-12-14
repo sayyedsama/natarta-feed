@@ -1,5 +1,5 @@
 {
- "_note": "Every source: official public feed. Only headline, date, short summary and a link back are republished. Federal works (FBI/IC3, CISA, FTC) are US public domain (17 U.S.C. \u00a7105). Local/state government feeds: public RSS meant for syndication; review each site's terms before enabling and keep 'link back + attribution'. 'scamFilter' keeps only scam/fraud items from general news feeds.",
+ "_note": "Every source: official public feed. Only headline, date, short summary and a link back are republished. Federal works (FBI/IC3, CISA, FTC) are US public domain (17 U.S.C. §105). Local/state government feeds: public RSS meant for syndication; review each site's terms before enabling and keep 'link back + attribution'. 'scamFilter' keeps only scam/fraud items from general news feeds.",
  "sources": [
   {
    "id": "ic3",
@@ -38,15 +38,15 @@
   },
   {
    "id": "ftc-alerts",
-   "name": "FTC Consumer Alerts",
-   "url": "https://consumer.ftc.gov/consumer-alerts/rss",
+   "name": "FTC consumer protection news",
+   "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
    "regions": [
     "national"
    ],
    "license": "US federal public domain",
-   "scamFilter": false,
+   "scamFilter": true,
    "enabled": true,
-   "_status": "URL returned 404 from our test box (site may block non-browser fetches); verify the exact feed URL on the first GitHub Action run"
+   "_note": "Dec 14, 2026: consumer.ftc.gov/consumer-alerts/rss is gone (404/403). This is the FTC feed listed at ftc.gov/stay-connected/rss; scamFilter keeps scam and fraud items only."
   },
   {
    "id": "fairfax-police",
@@ -56,7 +56,7 @@
     "state:VA",
     "metro:dc-nova"
    ],
-   "license": "Local government public RSS \u2014 terms review pending",
+   "license": "Local government public RSS — terms review pending",
    "scamFilter": true,
    "enabled": true
   },
@@ -68,7 +68,7 @@
     "state:VA",
     "metro:dc-nova"
    ],
-   "license": "Local government public RSS \u2014 terms review pending",
+   "license": "Local government public RSS — terms review pending",
    "scamFilter": true,
    "enabled": true
   },
@@ -80,7 +80,7 @@
     "state:TN",
     "metro:memphis"
    ],
-   "license": "Local government public RSS \u2014 terms review pending",
+   "license": "Local government public RSS — terms review pending",
    "scamFilter": true,
    "enabled": true
   },
@@ -91,7 +91,7 @@
    "regions": [
     "state:VA"
    ],
-   "license": "State government \u2014 terms review pending",
+   "license": "State government — terms review pending",
    "scamFilter": true,
    "enabled": false,
    "_status": "HTTP 403 to automated requests; left OFF. Ask the office for a feed or permission."
@@ -103,7 +103,7 @@
    "regions": [
     "state:TN"
    ],
-   "license": "State government \u2014 HTML page, no RSS found",
+   "license": "State government — HTML page, no RSS found",
    "scamFilter": true,
    "enabled": false,
    "_status": "No RSS found; we don't scrape HTML. Left OFF until an official feed or permission exists."

@@ -20,7 +20,7 @@ import { fetchSpywarePacked, fetchIosLines } from './spyware.mjs';
 const here = path.dirname(new URL(import.meta.url).pathname);
 const { sources } = JSON.parse(fs.readFileSync(path.join(here, 'sources.json'), 'utf8'));
 const OUT = path.join(here, '..', 'feed-out');
-const UA = 'NatartaScamAlerts/1.0 (+https://github.com/; public-safety feed reader)';
+const UA = 'NatartaScamAlerts/1.0 (+https://natarta.com; public-safety feed reader)'; // Dec 14: ftc.gov answers 403 to a UA naming github.com
 const SCAM_RE = /\b(scam|scams|scammer|fraud|phish|smish|impersonat|imposter|identity theft|gift card|swindl|con artist|deceptive|counterfeit|ransomware|extort|sextortion|elder abuse|elder financial|robocall|spoof)/i;
 const STRICT_RE = /\b(scam|scams|scammer|impersonat|imposter|elder|seniors?|older (adults|americans)|phish|smish|robocall|warn|alert|romance|sextortion|grandparent|tech support|gift card)/i;
 const NOT_CONSUMER_RE = /\b(programmable logic|wastewater|industrial control|critical infrastructure|sector|vulnerabilit|CVE-|election crimes)/i;
